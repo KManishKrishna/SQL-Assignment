@@ -1,0 +1,11 @@
+AGGREGATE FUNCTIONS – EXPLANATION
+
+COUNT() – Counts the number of records/rows.
+
+SUM() – Calculates the total of numeric values.
+
+AVG() – Calculates the average of numeric values.
+
+MAX() – Finds the highest value.
+
+MIN() – Finds the lowest value.
